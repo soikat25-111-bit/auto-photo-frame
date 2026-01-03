@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Photo Frame Editor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+ 
+  
+  
+</head>
+<body>
+
+<div class="editor">
+  <h2>Auto Photo Frame</h2>
+
+  <!-- Upload -->
+  <label class="upload-box">
+    <input type="file" id="upload" accept="image/*">
+    <span>📷 Tap to upload photo</span>
+  </label>
+
+  <!-- Frame dropdown -->
+  <div class="select-box">
+    <select id="frameSelect">
+      <option value="frame1.png">Frame Style 1</option>
+      <option value="frame2.png">Frame Style 2</option>
+      <option value="frame3.png">Frame Style 3</option>
+      <option value="frame4.png">Frame Style 4</option>
+    </select>
+  </div>
+
+  <!-- Canvas -->
+  <div class="canvas-wrapper">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- Actions -->
+  <div class="actions">
+    <button class="download-btn" onclick="downloadImage()">Download</button>
+    <button class="reset-btn" onclick="location.reload()">Reset</button>
+  </div>
+  <div class="actions">
+    <p>This web-based software has been developed to create a Facebook profile frame in celebration of the Diamond Jubilee of Shambhupur High School</p>
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
